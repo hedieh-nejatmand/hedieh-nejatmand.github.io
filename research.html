@@ -5,13 +5,18 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Research | Hedieh Nejatmand Malari</title>
+
   <meta name="description" content="Research on working memory, category learning, cognitive load, and metacognition by Hedieh Nejatmand Malari.">
+
   <link rel="canonical" href="https://hedieh-nejatmand.github.io/research.html">
   <link rel="stylesheet" href="site.css">
+
   <style>
     .research-page {
       padding-top: 0;
     }
+
+    /* Research banner */
 
     .research-hero {
       display: grid;
@@ -45,16 +50,150 @@
 
     .research-page #research {
       padding-top: clamp(36px, 5vw, 64px);
+      padding-bottom: 60px;
+    }
+
+    /* Big Picture */
+
+    .research-overview {
+      max-width: 960px;
+      margin: 0 auto;
+      padding-bottom: 38px;
     }
 
     .research-overview h2 {
-      margin-bottom: 22px;
+      margin-bottom: 24px;
       font-size: clamp(2rem, 4vw, 3rem);
+      color: #76273E;
+    }
+
+    .research-page .research-overview p {
+      max-width: none;
+      margin: 0 0 18px;
+      font-size: 1.05rem;
+      line-height: 1.8;
+    }
+
+    .research-overview .overview-question {
+      font-size: clamp(1.15rem, 2vw, 1.4rem);
+      line-height: 1.6;
+      font-weight: 600;
+      color: #76273E;
+      margin-bottom: 24px;
+    }
+
+    /* Research projects */
+
+    .research-projects {
+      max-width: 960px;
+      margin: 0 auto;
+      scroll-margin-top: 100px;
+    }
+
+    .research-page .research-study {
+      padding: 40px 0;
+      margin: 0;
+      border-top: 1px solid #DDD3C6;
+      border-bottom: none;
+    }
+
+    .research-page .research-study h2 {
+      margin: 0 0 8px;
+      max-width: none;
+      font-size: clamp(1.5rem, 2.5vw, 1.9rem);
+      line-height: 1.3;
+      letter-spacing: -0.02em;
+      color: #76273E;
+      font-weight: 650;
+    }
+
+    .research-page .research-study p {
+      max-width: none;
+      margin: 0 0 17px;
+      font-size: 1.05rem;
+      line-height: 1.8;
+    }
+
+    .research-page .research-study .project-subtitle {
+      color: #756B64;
+      font-size: 0.95rem;
+      line-height: 1.5;
+      margin-bottom: 22px;
+    }
+
+    .research-page .research-study .research-question {
+      color: #76273E;
+      font-weight: 600;
+      font-size: 1.12rem;
+      line-height: 1.6;
+      margin-bottom: 20px;
+      padding-left: 16px;
+      border-left: 3px solid #76273E;
+    }
+
+    /* Research keywords */
+
+    .research-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 24px;
+    }
+
+    .research-tag {
+      display: inline-block;
+      padding: 5px 12px;
+      border: 1px solid #E4DAD0;
+      border-radius: 5px;
+      background-color: #EFE7DE;
+      color: #6D3D45;
+      font-size: 0.8rem;
+      line-height: 1.5;
+      font-weight: 500;
+    }
+
+    /* Publication link */
+
+    .research-page .research-study .paper-link {
+      display: inline-block;
+      color: #76273E;
+      font-size: 0.95rem;
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+      margin-top: 5px;
+    }
+
+    .paper-link:hover {
+      opacity: 0.75;
+    }
+
+    /* Responsive layout */
+
+    @media (max-width: 600px) {
+      .research-overview {
+        padding-bottom: 24px;
+      }
+
+      .research-page .research-study {
+        padding: 30px 0;
+      }
+
+      .research-page .research-study p,
+      .research-page .research-overview p {
+        font-size: 1rem;
+        line-height: 1.75;
+      }
+
+      .research-page .research-study .research-question {
+        font-size: 1.05rem;
+      }
     }
   </style>
 </head>
 
 <body>
+
   <header>
     <nav class="container">
 
@@ -77,110 +216,139 @@
 
     <div class="research-hero">
       <div class="container">
+
         <h1>Research Interests</h1>
+
         <p>
-          Exploring the interplay between working memory, learning,
-          and metacognition.
+          Exploring the interplay between working memory,
+          learning, and metacognition.
         </p>
+
       </div>
     </div>
 
     <section id="research" class="container">
 
+      <!-- THE BIG PICTURE -->
+
       <div class="research-overview">
+
         <h2>The Big Picture</h2>
 
-        <p>
-          <strong>
-            How do we learn when our cognitive resources are limited,
-            and how does what we learn reshape the way we process and
-            remember information?
-          </strong>
+        <p class="overview-question">
+          How do we learn when our cognitive resources are limited,
+          and how does what we learn reshape the way we process
+          and remember information?
         </p>
 
         <p>
-          My research focuses on the interplay between working memory
-          and learning. I am particularly interested in how cognitive
-          demands shape learning, how acquired knowledge influences
-          working memory, and how individuals monitor their learning
-          progress through judgments of learning (JOLs) and make
-          learning decisions.
+          My research focuses on the interplay between working
+          memory and learning. I am particularly interested in
+          how cognitive demands shape learning, how acquired
+          knowledge influences working memory, and how individuals
+          monitor their learning progress through judgments of
+          learning (JOLs) and make learning decisions.
         </p>
 
         <p>
-          I use <em>category learning</em> as an experimental framework
-          to investigate these questions. By manipulating category
-          structure, sensory modality, and learning conditions, I
-          examine how knowledge is acquired, generalized, and used
-          to shape subsequent cognitive processes.
+          I use <em>category learning</em> as an experimental
+          framework to investigate these questions. By manipulating
+          category structure, sensory modality, and learning
+          conditions, I examine how knowledge is acquired,
+          generalized, and used to shape subsequent cognitive processes.
         </p>
 
         <p>
           Through controlled behavioral experiments, quantitative
           analyses, and computational modeling, I aim to better
-          understand the mechanisms underlying learning and cognitive
-          performance, with broader implications for training and
-          human performance in cognitively demanding environments.
+          understand the mechanisms underlying learning and
+          cognitive performance, with broader implications for
+          training and human performance in cognitively demanding
+          environments.
         </p>
 
       </div>
 
+
       <div id="projects" class="research-projects">
 
+        <!-- PROJECT 1 -->
+
         <article class="research-study">
-          <h2>
-            Domain-General and Modality-Specific Contributions
-            of Working Memory to Category Learning
-          </h2>
 
-          <p>
-            Learning often takes place while we are managing multiple
-            demands on our cognitive resources. Yet, it remains unclear
-            whether the working memory resources that support learning
-            are shared across sensory modalities or specific to the
-            type of information being processed.
+          <h2>Working Memory and Category Learning</h2>
+
+          <p class="project-subtitle">
+            Domain-general and modality-specific contributions
+          </p>
+
+          <p class="research-question">
+            Does category learning rely on shared or
+            modality-specific working memory resources?
           </p>
 
           <p>
-            My research investigates how verbal, visuospatial, and
-            nonverbal auditory working memory contribute to rule-based
-            and information-integration category learning across
-            visual and auditory modalities.
+            Learning often takes place while we are managing
+            competing demands on our cognitive resources.
+            My research investigates how verbal, visuospatial,
+            and nonverbal auditory working memory contribute
+            to rule-based and information-integration category
+            learning across visual and auditory modalities.
           </p>
 
           <p>
-            Using dual-task paradigms, behavioral experiments, and
-            computational modeling, I examine how competing cognitive
-            demands influence learning, categorization strategies,
-            and subsequent generalization.
+            Using dual-task paradigms and computational modeling,
+            I examine how competing cognitive demands influence
+            learning, categorization strategies, and subsequent
+            generalization.
           </p>
 
           <p>
-            This work aims to clarify the relationship between working
-            memory and learning, with broader implications for training
-            and human performance in cognitively demanding environments.
+            This work aims to clarify the relationship between
+            working memory and learning, with implications for
+            training and human performance in cognitively
+            demanding environments.
           </p>
+
+          <div class="research-tags">
+            <span class="research-tag">Working Memory</span>
+            <span class="research-tag">Category Learning</span>
+            <span class="research-tag">Cognitive Load</span>
+            <span class="research-tag">Generalization</span>
+          </div>
+
         </article>
 
+
+        <!-- PROJECT 2 -->
+
         <article class="research-study">
-          <h2>
-            The Role of Category Learning and Linguistic Labels
-            in Visual Working Memory
-          </h2>
+
+          <h2>Category Learning and Visual Working Memory</h2>
+
+          <p class="project-subtitle">
+            The role of acquired category knowledge and linguistic labels
+          </p>
+
+          <p class="research-question">
+            Can learning new categories enhance visual working
+            memory, and do linguistic labels provide additional benefits?
+          </p>
 
           <p>
             Stimulus familiarity can enhance visual working memory
-            performance. I am interested in whether similar benefits
-            can emerge for novel stimuli through category learning.
+            performance. I am interested in whether similar
+            benefits can emerge for novel stimuli through
+            category learning.
           </p>
 
           <p>
             Using novel stimuli allows me to experimentally control
             the acquisition of category knowledge while minimizing
             the influence of prior familiarity. I am particularly
-            interested in whether linguistic labels provide additional
-            memory benefits beyond those associated with learning
-            category structure.
+            interested in whether linguistic labels provide
+            additional memory benefits beyond those associated
+            with learning category structure.
           </p>
 
           <p>
@@ -191,30 +359,48 @@
           </p>
 
           <p>
-            This work explores how newly acquired category knowledge
-            and language shape visual working memory representations.
+            This work explores how newly acquired category
+            knowledge and language shape visual working memory
+            representations.
           </p>
+
+          <div class="research-tags">
+            <span class="research-tag">Visual Working Memory</span>
+            <span class="research-tag">Category Learning</span>
+            <span class="research-tag">Linguistic Labels</span>
+            <span class="research-tag">Memory Representations</span>
+          </div>
+
         </article>
 
+
+        <!-- PROJECT 3 -->
+
         <article class="research-study">
-          <h2>
-            Metacognitive Monitoring, Working Memory,
-            and Learning Decisions
-          </h2>
+
+          <h2>Metacognitive Monitoring and Working Memory</h2>
+
+          <p class="project-subtitle">
+            Cognitive load, judgments of learning, and learning decisions
+          </p>
+
+          <p class="research-question">
+            How does working memory load influence our ability
+            to judge what we have learned and decide when to stop practicing?
+          </p>
 
           <p>
             Effective learning depends not only on how we acquire
-            knowledge but also on how accurately we evaluate what
-            we have learned and decide whether further practice
-            is necessary.
+            knowledge but also on how accurately we evaluate
+            what we have learned and decide whether further
+            practice is necessary.
           </p>
 
           <p>
-            My research explores how working memory demands influence
-            metacognitive judgments and learning decisions. I am
-            particularly interested in whether cognitive load affects
-            people's ability to accurately assess their learning
-            progress and regulate their cognitive effort.
+            I am particularly interested in whether working memory
+            load affects the accuracy of metacognitive judgments
+            and how these judgments relate to decisions about
+            investing further cognitive effort in learning.
           </p>
 
           <p>
@@ -224,16 +410,30 @@
             practicing, and subsequent generalization.
           </p>
 
-          <p>
-            This work lies at the intersection of working memory,
-            metacognitive monitoring, and learning regulation,
-            with broader implications for effective training
-            in cognitively demanding environments.
-          </p>
+          <div class="research-tags">
+            <span class="research-tag">Metacognition</span>
+            <span class="research-tag">Working Memory</span>
+            <span class="research-tag">Judgments of Learning</span>
+            <span class="research-tag">Learning Decisions</span>
+          </div>
+
         </article>
 
+
+        <!-- PROJECT 4 -->
+
         <article class="research-study">
+
           <h2>Mental Imagery and Category Learning</h2>
+
+          <p class="project-subtitle">
+            Individual differences across sensory modalities
+          </p>
+
+          <p class="research-question">
+            Are people with more vivid mental imagery better
+            at learning categories?
+          </p>
 
           <p>
             Mental imagery varies considerably across individuals.
@@ -249,15 +449,27 @@
             modality-specific category learning.
           </p>
 
-          <p>
-            <a href="https://escholarship.org/uc/item/33v8b4sb">
-              Read the paper
-            </a>.
-          </p>
+          <a
+            class="paper-link"
+            href="https://escholarship.org/uc/item/33v8b4sb"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Read the paper &rarr;
+          </a>
+
+          <div class="research-tags">
+            <span class="research-tag">Mental Imagery</span>
+            <span class="research-tag">Individual Differences</span>
+            <span class="research-tag">Category Learning</span>
+          </div>
+
         </article>
 
       </div>
+
     </section>
+
   </main>
 
   <footer>
@@ -265,5 +477,6 @@
       © 2026 Hedieh Nejatmand Malari · Built with GitHub Pages
     </div>
   </footer>
+
 </body>
 </html>
