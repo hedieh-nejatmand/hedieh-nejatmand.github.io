@@ -1,15 +1,17 @@
+
 :root {
   --accent: #70263D;
   --accent-dark: #54182D;
   --text: #2E2525;
   --muted: #675850;
-  --line: #E7D8C9;
-  --background: #FBF4E8;
-  --soft-background: #F4E8D9;
+  --line: #E5DED5;
+  --background: #FCFAF5;
+  --soft-background: #F5F0E8;
   --tag-background: #EEDDE0;
   --tag-text: #5A2135;
   --max-width: 1040px;
 }
+
 
 h1,
 h2 {
